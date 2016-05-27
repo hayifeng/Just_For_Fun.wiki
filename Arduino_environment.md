@@ -8,10 +8,10 @@ Arduino环境搭建还是比较简单，直接从官网上下载IDE直接安装�
 * Arduino IDE
 
 去[官网下载页面](http://www.arduino.org/downloads)下载linux版本安装包。</br>
-![](http://i2.buimg.com/7423062838dfb0ebt.jpg)</br>
+![](http://i2.buimg.com/7423062838dfb0ebs.png)</br>
 下载回来的安装包应该是tar.xz的压缩格式，解压命令为：`tar xvJf <你的安装包文件>`,
 解压完后，进入文件夹，就会有一个可执行文件，如图，绿色那个就是。</br>
-![](http://i4.buimg.com/f45e897c0ed81549t.jpg)</br>
+![](http://i4.buimg.com/f45e897c0ed81549s.png)</br>
 在当前目录输入`./arduino`命令即可打开软件了。
 
 * PlatformIO
